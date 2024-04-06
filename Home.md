@@ -57,13 +57,12 @@ Se pueden realizar reuniones extraordinarias para la solución de incidentes y/o
 |Acción| Quien | Cuando | Donde |
 |--|--|--|--|
 |Crear Rama Develop|El Equipo|En la semana 3 se genera la rama Develop desde la rama Master | Repositorio Remoto|
-|Crear Ramas Features| Cada uno de los integrantes del equipo | Cada integrante crea una rama feature para la historia de usuario que se le asigne | Repositorio Remoto|
+|Crear Ramas Features| El Equipo | Al inicio de cada Sprint un integrante del equipo crea una rama feature para las historias de usuario que se vayan a trabajar en el Sprint | Repositorio Remoto|
 |Crear Rama Release1| El Equipo | Un integrante del equipo crea la rama Release1, en la que se integra todas las historias del sprint 1, una vez que todas las historias de usario cumplan con el criterio de DONE | Repositorio Remoto |
 |Realizar tareas de desarrollo| Cada uno de los integrantes del proyecto según asignación| De acuerdo a las asignaciones y los compromisos acordados, cada persona se encarga de implementar las tareas que le corresponde de una historia de usuario| Repositorio local|
-|Ejecutar pruebas|Cado uno de los integrantes del proyecto| Cada integrante se asegura de que las pruebas de la HU asignada funcionan correctamente.|Repositorio local|
-|Push de rama Feature|Cada uno de los integrantes del proyecto| Cada integrante sube su rama Feature con los desarrollos realizados para una HU|Repositorio Remoto|
+|Ejecutar pruebas|Cado uno de los integrantes del proyecto| Cada integrante se asegura de que las pruebas de las tareas asignadas funcionan correctamente.|Repositorio local|
+|Push de rama Feature|Cada uno de los integrantes del proyecto| Cada integrante sube los cambios a la rama Feature con los desarrollos realizados según tareas asignadas|Repositorio Remoto|
 |Pull de rama Develop|Cada una de las integrantes del proyecto|Cada integrante hace pull a su rama local Develop para traer los cambios que hayan podido subir los demás compañeros |Repositorio Local|
 |Merge de rama Develop con rama Feature|Cada uno de las integrantes del proyecto|Cada integrante hace merge de su rama Feature con la rama Develop, cuando encuentra que ésta tiene modificaciones o desea subir sus propios cambio de Feature a Develop|Repositorio Local|
 |Push de rama Develop|Cada uno de las integrantes del proyecto| Cada integrante hace push de la rama Develop luego de haber realizado el Merge. | Repositorio Remoto |
-|Generar rama release|El equipo en común acuerdo|Finalizada el Sprint 1 y finalizado el Sprint 2, en una reunión de equipo se verifica que todas las pruebas funcionan correctamente, se verifica estado de Jenkins y Coverage y luego se procede con la generación de un Release1 del proyecto con lo implementado del Sprint 1, y un Release2 con lo implementado en el Release2.| Repositorio Remoto |
-|Reunión de equipo de trabajo | las integrantes del proyecto| Lunes :asignación de tareas, miércoles: revisión de avance y viernes: pruebas finales, resolución de Bugs, sábado: entrega de HU asignada en la semana| Repositorio Remoto|
+|Generar rama release|El equipo en común acuerdo|Finalizado el Sprint 1, el Sprint 2 y el Sprint 3, en una reunión de equipo se verifica que todas las pruebas funcionan correctamente y luego se procede con la generación de un Release1 del proyecto con lo implementado del Sprint 1, un Release2 con lo implementado en el Sprint 2 y un Release3 con lo implementado en el Sprint 3.| Repositorio Remoto |
