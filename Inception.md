@@ -13,22 +13,22 @@
 
 # Diseño UI
 
-## HU01 Consultar catálogo de álbumes
+**HU01 Consultar catálogo de álbumes**
 
-## HU02 Consultar la información detallada de un álbum
+**HU02 Consultar la información detallada de un álbum**
 
-## HU03 Consultar el listado de artistas
+**HU03 Consultar el listado de artistas**
 
 ![image](https://github.com/elle184/vinilapp/assets/129342513/e364a57d-e222-4cbd-8211-81f6c2c42841)
 
-## HU04 Consultar la información detallada de un artista
+**HU04 Consultar la información detallada de un artista**
 
 ![image](https://github.com/elle184/vinilapp/assets/129342513/811d59a4-f56a-49bd-a365-a537a49556a3)
 
-## HU05 Consultar listado de coleccionistas
+**HU05 Consultar listado de coleccionistas**
 
-## HU06 Consultar la información detallada de un coleccionista
+**HU06 Consultar la información detallada de un coleccionista**
 
-## HU07 Crear un álbum
+**HU07 Crear un álbum**
 
-## HU08 Asociar tracks con un álbum
+**HU08 Asociar tracks con un álbum**
