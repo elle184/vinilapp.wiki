@@ -8,4 +8,6 @@ Nos reunimos a partir de las 9am hasta las 2pm para revisar los acuerdos propues
 
 **Reunión Abril 7**
 
+Estimación de historias y distribución de historias en cada Sprint.
+
 [Ver Video](https://youtu.be/0CVBmcRKGhk)
