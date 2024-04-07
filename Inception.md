@@ -15,6 +15,8 @@
 
 **HU01 Consultar catálogo de álbumes**
 
+<img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/2080035/44863566-39ae-4db2-8936-a6519a4c2577">
+
 **HU02 Consultar la información detallada de un álbum**
 
 **HU03 Consultar el listado de artistas**
