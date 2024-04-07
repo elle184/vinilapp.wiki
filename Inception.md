@@ -10,6 +10,8 @@
 | [HU06](https://github.com/elle184/vinilapp/issues/6) | Consultar la información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
 | [HU07](https://github.com/elle184/vinilapp/issues/7) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. |
 | [HU08](https://github.com/elle184/vinilapp/issues/8) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catalogo. |
+| [HU16](https://github.com/elle184/vinilapp/issues/9) | Menú principal | Como usuario visitante quiero ver el menú principal de la aplicación para poder seleccionar algunas de las opciones que el sistema me presenta. |
+| [HU17](https://github.com/elle184/vinilapp/issues/10) | Menú de opciones | Como usuario visitante quiero ver el menú principal de la aplicación para poder seleccionar algunas de las opciones que el sistema me presenta. |
 
 # Diseño UI
 
