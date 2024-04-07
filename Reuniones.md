@@ -8,4 +8,4 @@ Nos reunimos a partir de las 9am hasta las 2pm para revisar los acuerdos propues
 
 **Reunión Abril 7**
 
-[Ver Video] (https://youtu.be/0CVBmcRKGhk)
+[Ver Video](https://youtu.be/0CVBmcRKGhk)
