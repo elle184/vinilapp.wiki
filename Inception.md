@@ -15,6 +15,8 @@
 
 # Diseño UI
 
+[Figma](https://www.figma.com/file/qcthDM1hSWQ2BSOiGJb0xm/VinilApp?type=design&node-id=0%3A1&mode=design&t=nSPfnhzcOKZRgMNI-1)
+
 **HU01 Consultar catálogo de álbumes**
 
 <img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/2080035/44863566-39ae-4db2-8936-a6519a4c2577">
