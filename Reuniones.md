@@ -10,4 +10,28 @@ Nos reunimos a partir de las 9am hasta las 2pm para revisar los acuerdos propues
 
 Estimación de historias y distribución de historias en cada Sprint.
 
+
+**Abril 11**
+
+*Resumen:*
+En esta sesión, revisamos el feedback recibido de los comentarios sobre la entrega de la semana 1. Se identificó la necesidad de mejorar y completar la documentación de las historias de usuario para hacer más fácil la gestión de tareas.
+
+*Desarrollo:*
+
+Feedback de la entrega de la semana 1: Se analizaron los comentarios recibidos de la entrega anterior. Se destacó la dificultad para gestionar las tareas debido a la falta de claridad en la documentación de las historias de usuario.
+
+Identificación de áreas de mejora: Se identificó la necesidad de mejorar la claridad y estructura de las historias de usuario para facilitar la comprensión de las tareas asociadas.
+
+*Acciones tomadas:*
+
+Revisión de la documentación existente.
+Actualización de las historias de usuario para incluir detalles específicos sobre las tareas requeridas.
+
+*Próximos pasos:*
+
+Implementación de los cambios en la documentación.
+Comunicación de las actualizaciones al equipo.
+Monitoreo continuo del feedback para evaluar la efectividad de las mejoras realizadas.
+
+
 [Ver Video](https://youtu.be/0CVBmcRKGhk)
