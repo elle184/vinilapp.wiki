@@ -31,7 +31,7 @@
 
 **HU04 Consultar la información detallada de un artista**
 
-![image](https://github.com/elle184/vinilapp/assets/129342513/811d59a4-f56a-49bd-a365-a537a49556a3)
+<img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/1e30c73f-c278-4e1d-97d7-2a3cc4e57f67">
 
 **HU05 Consultar listado de coleccionistas**
 
