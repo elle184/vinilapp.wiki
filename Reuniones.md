@@ -10,6 +10,8 @@ Nos reunimos a partir de las 9am hasta las 2pm para revisar los acuerdos propues
 
 Estimación de historias y distribución de historias en cada Sprint.
 
+[Ver Video](https://youtu.be/0CVBmcRKGhk)
+
 ## SEMANA 2
 
 **Abril 11**
@@ -34,5 +36,3 @@ Implementación de los cambios en la documentación.
 Comunicación de las actualizaciones al equipo.
 Monitoreo continuo del feedback para evaluar la efectividad de las mejoras realizadas.
 
-
-[Ver Video](https://youtu.be/0CVBmcRKGhk)
