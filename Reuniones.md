@@ -36,3 +36,6 @@ Implementación de los cambios en la documentación.
 Comunicación de las actualizaciones al equipo.
 Monitoreo continuo del feedback para evaluar la efectividad de las mejoras realizadas.
 
+**Abril 13**
+
+En una revisión sobre lo que queda por corregir del feedback, revisamos la modificación realizada a la manera de documentar los puntos de historias según lo recomendado y se crearon y asignaron los tags. Debido a la carga académica de la mayoría del equipo, una integrante dará apoyo en la creación de las tareas de las historias como issues y en el prototipo, dado que los diseños ya están creados. Finalmente, acordamos una reunión para el domingo 14 con el fin de revisar que todo esté completo y generar la creación de las carpetas del proyecto base, subirlo a la rama principal y que todos trabajemos sobre el mismo esqueleto. Para esta tarea acordamos que el integrante Adrian la realizaría. 
