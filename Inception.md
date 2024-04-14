@@ -43,7 +43,7 @@
 
 **HU07 Crear un álbum**
 
-![image](https://github.com/elle184/vinilapp/assets/142359247/4af5f9f7-2bf3-4db0-ae7c-3db826b89e15)
+<img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/c1cab8f8-4914-4d33-bdc9-f24d5b4b8cfd">
 
 **HU08 Asociar tracks con un álbum**
 
