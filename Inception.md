@@ -35,6 +35,8 @@
 
 **HU05 Consultar listado de coleccionistas**
 
+<img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/43368a4c-10e3-4a29-add3-5a78078b084a">
+
 **HU06 Consultar la información detallada de un coleccionista**
 
 **HU07 Crear un álbum**
