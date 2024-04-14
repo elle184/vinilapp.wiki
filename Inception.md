@@ -39,6 +39,8 @@
 
 **HU06 Consultar la información detallada de un coleccionista**
 
+<img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/741c05d3-84e7-4de9-84f4-ccfe591f3187">
+
 **HU07 Crear un álbum**
 
 ![image](https://github.com/elle184/vinilapp/assets/142359247/4af5f9f7-2bf3-4db0-ae7c-3db826b89e15)
