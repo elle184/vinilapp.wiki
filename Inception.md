@@ -47,4 +47,4 @@
 
 **HU08 Asociar tracks con un álbum**
 
-![image](https://github.com/elle184/vinilapp/assets/142359247/8f95e7a8-41da-41c1-ab2c-9714e038b534)
+<img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/ade9f5c7-b8fd-4013-ad87-eebc65d17f88">
