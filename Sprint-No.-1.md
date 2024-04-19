@@ -1,1 +1,2 @@
-Sprint No. 1
+## Estrategia de Pruebas
+
