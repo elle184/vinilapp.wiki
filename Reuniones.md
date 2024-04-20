@@ -1,6 +1,6 @@
-# BITÁCORA
+# Bitácora
 
-## SEMANA 1
+## Semana 1
 
 **Abril 6**
 
@@ -12,7 +12,7 @@ Estimación de historias y distribución de historias en cada Sprint.
 
 [Ver Video](https://youtu.be/0CVBmcRKGhk)
 
-## SEMANA 2
+## Semana 2
 
 **Abril 11**
 
@@ -40,4 +40,8 @@ Monitoreo continuo del feedback para evaluar la efectividad de las mejoras reali
 
 En una revisión sobre lo que queda por corregir del feedback, revisamos la modificación realizada a la manera de documentar los puntos de historias según lo recomendado y se crearon y asignaron los tags. Debido a la carga académica de la mayoría del equipo, una integrante dará apoyo en la creación de las tareas de las historias como issues y en el prototipo, dado que los diseños ya están creados. Finalmente, acordamos una reunión para el domingo 14 con el fin de revisar que todo esté completo y generar la creación de las carpetas del proyecto base, subirlo a la rama principal y que todos trabajemos sobre el mismo esqueleto. Para esta tarea acordamos que el integrante Adrian la realizaría. 
 
-## SEMANA 3
+## Semana 3
+
+**Abril 16**
+
+[Ver video](https://github.com/elle184/vinilapp/assets/2080035/86ff2726-3f3d-4969-9394-e29c07a420dd)
