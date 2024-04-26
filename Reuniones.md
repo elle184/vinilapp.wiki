@@ -48,4 +48,11 @@ En una revisión sobre lo que queda por corregir del feedback, revisamos la modi
 
 **Abril 18**
 
-En esta reunión revisamos el diseño de la arquitectura y la estrategia de pruebas. Para el primero, se acordó que María se encargaría del modelo de clases y que los modelos de paquetes y componentes se harían una vez se subiera a github el esqueleto del proyecto, viendo también cómo se generan las carpetas en Android Studio. Para la segunda, la estrategia, se acordó que Natalia se encargaría de ir ingresando información y luego todos la revisaríamos para aportar ideas. Se acordó que Adrian generaría el esqueleto del proyecto y lo subiría a Git, y que todos intentaríamos hacer el despliegue del backend. Se propone reunirnos nuevamente el fin de semana para revisar avance de la semana. 
+En esta reunión revisamos el diseño de la arquitectura y la estrategia de pruebas. Para el primero, se acordó que María se encargaría del modelo de clases y que los modelos de paquetes y componentes se harían una vez se subiera a github el esqueleto del proyecto, viendo también cómo se generan las carpetas en Android Studio. Para la segunda, la estrategia, se acordó que Natalia se encargaría de ir ingresando información y luego todos la revisaríamos para aportar ideas. Se acordó que Adrian generaría el esqueleto del proyecto y lo subiría a Git, y que todos intentaríamos hacer el despliegue del backend. Se propone reunirnos nuevamente el fin de semana para revisar avance de la semana.
+
+## Semana 4
+
+** Abril 23 **
+https://github.com/elle184/vinilapp/assets/2080035/a35240a8-d822-4604-818d-7252443fbdb0
+
+
