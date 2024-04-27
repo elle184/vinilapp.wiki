@@ -48,3 +48,8 @@
 **HU08 Asociar tracks con un álbum**
 
 <img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/ade9f5c7-b8fd-4013-ad87-eebc65d17f88">
+
+# Retrospectiva
+
+![Restropectiva - Inception](https://github.com/elle184/vinilapp/assets/2080035/65e31c58-dcbd-4039-9fbe-d5c499504f9d)
+
