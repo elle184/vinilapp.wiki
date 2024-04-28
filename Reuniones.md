@@ -57,6 +57,6 @@ En esta reunión revisamos el diseño de la arquitectura y la estrategia de prue
 [Ver video](https://github.com/elle184/vinilapp/assets/2080035/a35240a8-d822-4604-818d-7252443fbdb0)
 
 
-**Abril 18**
+**Abril 28**
 
 
