@@ -52,8 +52,11 @@ En esta reunión revisamos el diseño de la arquitectura y la estrategia de prue
 
 ## Semana 4
 
-** Abril 23 **
+**Abril 23**
 
 [Ver video](https://github.com/elle184/vinilapp/assets/2080035/a35240a8-d822-4604-818d-7252443fbdb0)
+
+
+**Abril 18**
 
 
