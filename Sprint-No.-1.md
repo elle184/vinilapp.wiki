@@ -1,6 +1,6 @@
 ## Estrategia de Pruebas
 
-[Estrategia](https://github.com/elle184/vinilapp/files/15056414/Estrategia_de_pruebas.pdf)
+[Estrategia](https://github.com/elle184/vinilapp/files/15144963/Estrategia_de_pruebas-2.pdf)
 
 ## Inventario de pruebas exploratorias
 
