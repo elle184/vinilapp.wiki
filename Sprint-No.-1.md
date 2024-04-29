@@ -13,7 +13,8 @@
 
 ### Diagrama de Paquetes
 
-![ModeloPaquetes drawio](https://github.com/elle184/vinilapp/assets/129342513/53fc9294-b29e-4965-b9c8-c58ad193e1c7)
+![ModeloPaquetes drawio(1)](https://github.com/elle184/vinilapp/assets/129342513/dd11465d-ef32-41a2-abb8-fa1062f6309c)
+
 
 ### Diagrama de Componentes
 
