@@ -13,6 +13,7 @@
 
 ### Diagrama de Paquetes
 
+![ModeloPaquetes drawio](https://github.com/elle184/vinilapp/assets/129342513/53fc9294-b29e-4965-b9c8-c58ad193e1c7)
 
 ### Diagrama de Componentes
 
