@@ -59,4 +59,4 @@ En esta reunión revisamos el diseño de la arquitectura y la estrategia de prue
 
 **Abril 28**
 
-
+Nos reunimos para trabajar en la integración del proyecto y revisar en equipo el tema de la navegación ya que no se tenía claridad sobre la implementación. Debido a algunos inconvenientes experimentados sobre las dependencias y librerías durante la implementación, no se logra avanzar con el tema de las pruebas E2E. El equipo asume la responsabilidad de que no se lograr dar cumplimiento en su totalidad a la planeación y se compromete a ponerse al día en la siguiente semana, implementado lo que faltó de Sprint 1 junto con Sprint 2 en la primer semana, y hacer pruebas en la segunda semana. 
