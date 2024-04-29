@@ -53,3 +53,5 @@
 
 ![Restropectiva - Inception](https://github.com/elle184/vinilapp/assets/2080035/65e31c58-dcbd-4039-9fbe-d5c499504f9d)
 
+## Compromisos acordados
+
