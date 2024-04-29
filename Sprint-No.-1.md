@@ -18,3 +18,4 @@
 
 ### Diagrama de Componentes
 
+![ModeloComponentes drawio](https://github.com/elle184/vinilapp/assets/129342513/71279cba-b0ca-49e0-954e-c68bdbaf85f8)
