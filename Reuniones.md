@@ -66,3 +66,5 @@ Nos reunimos para trabajar en la integración del proyecto y revisar en equipo e
 **Mayo 02**
 
 Realizamos la planeación del sprint identificando las nuevas historias de usuario a realizar y también la planeación de las actividades que quedaron pendientes de deuda técnica del Sprint No. 1. 
+
+Creamos una nueva historia de usuario para manejar todo el tema de la navegación de la App y adicionalmente nos reunimos con el tutor para recibir el acompañamiento respectivo y la asesoría necesaria para lograr el objetivo de la navegación.
