@@ -36,8 +36,8 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 ### Diagrama de Componentes
 
 
+![Componentes2 drawio(1)](https://github.com/elle184/vinilapp/assets/129342513/0961ef29-5205-499e-a1ee-f412eaf10462)
 
-![Componente2 drawio](https://github.com/elle184/vinilapp/assets/129342513/6c824a00-3de8-4bd4-b0e3-8f94bf5d2d51)
 
 
 
