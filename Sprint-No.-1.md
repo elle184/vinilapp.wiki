@@ -34,7 +34,7 @@
 
 
 
-### Planes de acción
+### Planes de acción y compromisos
 
 #### Desarrollar código fuera del repositorio
 
