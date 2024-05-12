@@ -25,11 +25,11 @@
 
 <img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/ac0bac02-0104-4d9c-85ce-9c85be9a3957">
 
-**HU03 Consultar el listado de artistas**
+**HU04 Consultar el listado de artistas**
 
 <img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/485bbba1-7463-4167-a423-c2c1d8e2be1f">
 
-**HU04 Consultar la información detallada de un artista**
+**HU03 Consultar la información detallada de un artista**
 
 <img width="1137" alt="Screenshot 2024-04-07 at 8 26 47 AM" src="https://github.com/elle184/vinilapp/assets/129342513/1e30c73f-c278-4e1d-97d7-2a3cc4e57f67">
 
