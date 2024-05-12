@@ -22,4 +22,15 @@
 ![ModeloComponentes2 drawio](https://github.com/elle184/vinilapp/assets/129342513/0e98fbcc-e3f5-49e2-8b28-f86e530ffb0c)
 
 
+## Reflexión Estimación Sprint 1
 
+
+
+## Gráfica de Velocidad Sprint 1
+
+
+## Microoptimizaciones
+
+
+
+## Reporte del Perfilamiento de la App
