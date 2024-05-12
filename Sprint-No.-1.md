@@ -21,6 +21,14 @@
 
 ![ModeloComponentes drawio](https://github.com/elle184/vinilapp/assets/129342513/71279cba-b0ca-49e0-954e-c68bdbaf85f8)
 
+
+## Reflexión Estimación Sprint 1
+
+
+
+## Gráfica de Velocidad Sprint 1
+
+
 ## Retrospectiva
 
 
