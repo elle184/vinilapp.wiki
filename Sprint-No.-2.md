@@ -1,3 +1,18 @@
+## Cubrimiento de Funcionalidades
+
+HU16 - Menú principal 
+HU17 - Menú de opciones
+HU01 - Consultar catálogo de álbumes
+HU03 - Consultar la información detallada de un artista
+HU04 - Consultar el listado de artistas
+HU05 - Consultar listado de coleccionistas
+HU06 - Consultar la información detallada de un coleccionista
+
+
+## Diseño GUI
+
+Se realizaron modificaciones en la interfaz para las historias de usuario definidas en el punto anterior. Para ver en detalle estas modificionaes, ver el enlace de Figma
+
 ## Estrategia de Pruebas
 
 [Estrategia_de_pruebas-4.pdf](https://github.com/elle184/vinilapp/files/15287869/Estrategia_de_pruebas-4.pdf)
