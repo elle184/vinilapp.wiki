@@ -41,12 +41,6 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 
 
 
-## Reflexión Estimación Sprint 1
-
-
-
-## Gráfica de Velocidad Sprint 1
-
 
 ## Microoptimizaciones
 
