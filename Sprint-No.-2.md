@@ -36,7 +36,8 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 ### Diagrama de Componentes
 
 
-![ModeloComponentes2 drawio](https://github.com/elle184/vinilapp/assets/129342513/0e98fbcc-e3f5-49e2-8b28-f86e530ffb0c)
+![Componentes2 drawio](https://github.com/elle184/vinilapp/assets/129342513/4ddb621d-2a4b-4f8c-8aa0-b811e4d3b66a)
+
 
 
 ## Reflexión Estimación Sprint 1
