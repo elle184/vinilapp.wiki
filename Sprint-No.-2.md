@@ -1,6 +1,7 @@
 ## Estrategia de Pruebas
 
-[Estrategia]
+[Estrategia_de_pruebas-4.pdf](https://github.com/elle184/vinilapp/files/15287869/Estrategia_de_pruebas-4.pdf)
+
 
 ## Diseño Arquitectónico
 
