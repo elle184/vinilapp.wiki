@@ -29,6 +29,7 @@
 ## Gráfica de Velocidad Sprint 1
 
 
+
 ## Retrospectiva
 
 
