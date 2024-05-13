@@ -77,7 +77,7 @@ Durante el Sprint 1, el equipo completó un total de 20 puntos de historia. Sin 
 
 ## Retrospectiva
 
-![image](https://github.com/elle184/vinilapp/assets/129342513/9a6f376a-4ce5-4ccd-8f6c-250b02c26a8b)
+![image(17)](https://github.com/elle184/vinilapp/assets/129342513/180a2b92-f7af-4015-9e04-4578edfbebaa)
 
 
 ### Planes de acción y compromisos
