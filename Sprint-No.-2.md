@@ -17,8 +17,7 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 
 ## Estrategia de Pruebas
 
-[Estrategia_de_pruebas-4.pdf](https://github.com/elle184/vinilapp/files/15287869/Estrategia_de_pruebas-4.pdf)
-
+[Estrategia_de_pruebas-4-2.pdf](https://github.com/elle184/vinilapp/files/15289215/Estrategia_de_pruebas-4-2.pdf)
 
 ## Diseño Arquitectónico
 
