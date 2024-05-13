@@ -60,15 +60,18 @@ Se evidencia a continuación las correcciones realizadas en el código:
 
 Ejecutando la aplicación en un celular con APK  xxxx, obtenemos el siguiente rendimiento de la aplicación:
 
-Se hace clic en el botón Coleccionista, para acceder al menú
+Se hace clic en el botón Coleccionista, es decir, el primer botón de izquierda a derecha, para acceder al menú
 
 ![image(15)](https://github.com/elle184/vinilapp/assets/129342513/eed56784-5eb8-4c7c-b87b-69e0d6adf906)
 
 Se hace clic en Álbumes para obtener la lista
+
 ![image(16)](https://github.com/elle184/vinilapp/assets/129342513/53744d6b-e57d-4d1a-b4cb-fab4acb0174c)
 
-Se hace clic en Coleccionistas para obtener la lista
+Se hace clic en Artistas para obtener la lista
+
 ![image(13)](https://github.com/elle184/vinilapp/assets/129342513/0863c721-0166-41c7-924f-2f8f6857c30d)
 
-Se hace clic en Artista para obtener la lista
+Se hace clic en Coleccionistas para obtener la lista
+
 ![image(14)](https://github.com/elle184/vinilapp/assets/129342513/a1d11bbd-1c1f-426e-9797-531fbbfae450)
