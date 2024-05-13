@@ -23,7 +23,26 @@
 
 
 ## Reflexión Estimación Sprint 1
+*Estimación inicial*
 
+En el Sprint 1, teníamos cuatro historias de usuario planificadas con un total de 20 puntos de historia.
+
+*Desarrollo real*
+
+Aunque inicialmente se estimó dedicar *3 horas por persona* al sprint, debido a la falta de conocimiento en el tema, se terminaron dedicando más horas de las planificadas. En total, se dedicaron mas de *12 horas/semana* estimadas al desarrollo del Sprint 1.
+
+
+*Actividades pendientes*
+
+Aunque se completaron todas las historias de usuario planificadas, quedó pendiente la realización de pruebas y la implementación de la navegación entre las historias de usuario *HU16* y *HU17*.
+
+*Velocidad del equipo*
+
+Basándonos en las actividades completadas y el tiempo dedicado, podemos calcular la velocidad del equipo en este sprint. La velocidad se calcula dividiendo el total de puntos de historia completados entre el tiempo dedicado. En este caso, la velocidad sería aproximadamente *1.67 puntos/hora*.
+
+*Lecciones aprendidas*
+
+Es importante tener en cuenta que la falta de conocimiento en el tema puede afectar el tiempo dedicado al desarrollo del sprint. Esto puede llevar a ajustes en la planificación y en la estimación de futuros sprints, así como a la necesidad de adquirir más conocimiento o habilidades en áreas específicas para mejorar la eficiencia del equipo.
 
 
 ## Gráfica de Velocidad Sprint 1
@@ -31,7 +50,7 @@
 
 Fecha de Inicio del Sprint: 15.04.2024
 Fecha de Fin del Sprint: 28.04.2024
-Horas Dedicadas: 12 horas (3 horas por persona)
+Horas Dedicadas Estimadas: 12 horas/ semana  (3 horas por persona)
 
 Historias de Usuario (HU) Completadas:
 
@@ -48,8 +67,8 @@ Total de Puntos de Historia Completados: 20 puntos
 Cálculo de Velocidad:
 
 Velocidad = Puntos de Historia Completados / Horas Dedicadas
-Velocidad = 20 puntos / 12 horas
-Velocidad ≈ 1.67 puntos por hora
+Velocidad = 20 puntos / 12 horas (semana)
+Velocidad ≈ 1.67 puntos por hora (semana)
 
 Conclusiones:
 
