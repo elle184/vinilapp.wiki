@@ -29,7 +29,7 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 
 ### Diagrama de Paquetes
 
-![ModeloPaquetes drawio](https://github.com/elle184/vinilapp/assets/129342513/ccc9bee6-8d0a-43fe-93c1-f4394d718714)
+![ModeloPaquetes drawio(2)](https://github.com/elle184/vinilapp/assets/129342513/b7756c01-58b9-4171-8772-eb80d1a22bed)
 
 
 
