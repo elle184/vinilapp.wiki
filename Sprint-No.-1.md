@@ -27,8 +27,33 @@
 
 
 ## Gráfica de Velocidad Sprint 1
+![Untitled diagram-2024-05-13-012817](https://github.com/elle184/vinilapp/assets/142359247/4fa1780c-82ba-4c57-ad8e-4594b9d6315c)
 
+Fecha de Inicio del Sprint: 15.04.2024
+Fecha de Fin del Sprint: 28.04.2024
+Horas Dedicadas: 12 horas (3 horas por persona)
 
+Historias de Usuario (HU) Completadas:
+
+HU17 - Menú de opciones (5 puntos)
+HU16 - Menú principal (5 puntos)
+HU05 - Consultar listado de coleccionistas (5 puntos)
+HU03 - Consultar el listado de artistas (5 puntos)
+Historias de Usuario Pendientes:
+
+Pruebas
+Navegación entre HU 16 y 17
+Total de Puntos de Historia Completados: 20 puntos
+
+Cálculo de Velocidad:
+
+Velocidad = Puntos de Historia Completados / Horas Dedicadas
+Velocidad = 20 puntos / 12 horas
+Velocidad ≈ 1.67 puntos por hora
+
+Conclusiones:
+
+Durante el Sprint 1, el equipo completó un total de 20 puntos de historia. Sin embargo, se dejaron pendientes las pruebas y la implementación de la navegación entre HU 16 y 17. La velocidad promedio del equipo fue de aproximadamente 1.67 puntos por hora, considerando únicamente las historias de usuario completadas. Este resultado proporciona una medida de la eficiencia del equipo durante el sprint, pero se deben abordar las historias pendientes en sprints futuros
 
 ## Retrospectiva
 
