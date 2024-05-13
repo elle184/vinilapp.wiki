@@ -46,7 +46,8 @@ Es importante tener en cuenta que la falta de conocimiento en el tema puede afec
 
 
 ## Gráfica de Velocidad Sprint 1
-![Untitled diagram-2024-05-13-012817](https://github.com/elle184/vinilapp/assets/142359247/4fa1780c-82ba-4c57-ad8e-4594b9d6315c)
+![Untitled diagram-2024-05-13-014525](https://github.com/elle184/vinilapp/assets/142359247/d37f1590-4b69-4113-9133-164ad23c7567)
+
 
 Fecha de Inicio del Sprint: 15.04.2024
 Fecha de Fin del Sprint: 28.04.2024
