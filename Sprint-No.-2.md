@@ -64,7 +64,7 @@ Algunas correcciones adicionales que se realizan son:
 
 ## Reporte del Perfilamiento de la App
 
-Ejecutando la aplicación en un celular con APK  xxxx, obtenemos el siguiente rendimiento de la aplicación:
+Ejecutando la aplicación en un celular con versión Android 11, obtenemos el siguiente rendimiento de la aplicación:
 
 Se hace clic en el botón Coleccionista, es decir, el primer botón de izquierda a derecha, para acceder al menú
 
