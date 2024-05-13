@@ -56,6 +56,10 @@ Se evidencia a continuación las correcciones realizadas en el código:
 |------|------|
 |![image](https://github.com/elle184/vinilapp/assets/129342513/c096172e-aef3-4094-8cac-0c83a1a838f6)|![image(12)](https://github.com/elle184/vinilapp/assets/129342513/0bc73fbf-801b-4877-a22b-c2cdd6c05906)|
 
+Algunas correcciones adicionales que se realizan son: 
+1. Borrar los activities que se generan al crearlos como activities vacíos y que nunca se van a utilizar en la aplicación.
+2. Identificamos que teníamos replicado las clases del modelo y mantuvimos solamente las que correspondían al paquete data en model.
+
 
 ## Reporte del Perfilamiento de la App
 
