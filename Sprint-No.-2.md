@@ -59,6 +59,7 @@ Se evidencia a continuación las correcciones realizadas en el código:
 Algunas correcciones adicionales que se realizan son: 
 1. Borrar los activities que se generan al crearlos como activities vacíos y que nunca se van a utilizar en la aplicación.
 2. Identificamos que teníamos replicado las clases del modelo y mantuvimos solamente las que correspondían al paquete data en model.
+3. Eliminar los paquetes vacíos y ordenar los elementos para que cumplan con el MVVM. 
 
 
 ## Reporte del Perfilamiento de la App
