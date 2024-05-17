@@ -74,3 +74,9 @@ Creamos una nueva historia de usuario para manejar todo el tema de la navegació
 **Mayo 07**
 
 https://github.com/elle184/vinilapp/assets/2080035/f495340d-2f6b-4977-b782-81fa2c95ff6f
+
+## Semana 7
+
+**Mayo 15**
+
+Definimos para el avance de esta semana tener la interfaz del formulario para crear un álbum e implementar el código de consultar el detalle del álbum, para realizar pruebas la siguiente semana. Propusimos también avanzar en la documentación de la wiki en la parte del diseño de la arquitectura y en la reflexión de la estimación de la iteración anterior. Por último, acordamos reunirnos el día jueves 16 para realizar la retrospectiva de la iteración anterior.
