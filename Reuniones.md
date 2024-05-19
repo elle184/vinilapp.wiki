@@ -80,3 +80,7 @@ https://github.com/elle184/vinilapp/assets/2080035/f495340d-2f6b-4977-b782-81fa2
 **Mayo 15**
 
 Definimos para el avance de esta semana tener la interfaz del formulario para crear un álbum e implementar el código de consultar el detalle del álbum, para realizar pruebas la siguiente semana. Propusimos también avanzar en la documentación de la wiki en la parte del diseño de la arquitectura y en la reflexión de la estimación de la iteración anterior. Por último, acordamos reunirnos el día jueves 16 para realizar la retrospectiva de la iteración anterior.
+
+
+https://github.com/elle184/vinilapp/assets/2080035/073beaf4-248b-4a2b-bfed-4f0997e524a5
+
