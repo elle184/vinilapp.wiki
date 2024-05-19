@@ -91,3 +91,7 @@ Se hace clic en Coleccionistas para obtener la lista
 
 
 
+## Retrospectiva
+
+
+
