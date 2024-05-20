@@ -88,6 +88,7 @@ Se hace clic en Coleccionistas para obtener la lista
 
 
 ## Gráfica de Velocidad Sprint 2
+![Untitled diagram-2024-05-20-021743](https://github.com/elle184/vinilapp/assets/142359247/a6c156b5-9c09-4c76-aa19-9a8a9ce5a780)
 
 
 
