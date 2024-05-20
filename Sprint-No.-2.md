@@ -109,3 +109,8 @@ Se hace clic en Coleccionistas para obtener la lista
 
 1. Estar pendientes de los canales de comunicación.
 2. Comprometerse a que no pase de 2 días la retroalimentación en los canales de comunicación.
+
+#### Más compromiso al momento de las entregas
+
+1. Tener una lista de actividades a realizar.
+2. 
