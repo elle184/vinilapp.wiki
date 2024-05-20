@@ -108,4 +108,4 @@ Se hace clic en Coleccionistas para obtener la lista
 #### Los errores en la comunicación
 
 1. Estar pendientes de los canales de comunicación.
-2. 
+2. Comprometerse a que no pase de 2 días la retroalimentación en los canales de comunicación.
