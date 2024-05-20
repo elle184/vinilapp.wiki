@@ -149,3 +149,7 @@ Para futuros sprints, es importante continuar con la práctica de perfilamiento 
 
 1. Tener una lista de actividades a realizar.
 2. Definir un calendario de entregas de las actividades.
+
+#### Iniciativa para realizar las actividades de la semana
+
+1. Tomar la actividad pendiente siempre y cuando el integrante del equipo tenga espacio en su agenda de compromisos.
