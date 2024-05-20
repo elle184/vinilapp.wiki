@@ -84,6 +84,9 @@ Se hace clic en Coleccionistas para obtener la lista
 
 ![image(14)](https://github.com/elle184/vinilapp/assets/129342513/a1d11bbd-1c1f-426e-9797-531fbbfae450)
 
+## Reflexión del Sprint 2
+
+
 Horas estimadas: 3 horas por persona
 Horas dedicadas: 25.7 horas en total
 Motivo de desviación: Ajustes basados en conocimiento adquirido del Sprint 1
