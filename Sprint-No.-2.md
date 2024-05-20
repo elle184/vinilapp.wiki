@@ -153,3 +153,16 @@ Para futuros sprints, es importante continuar con la práctica de perfilamiento 
 #### Iniciativa para realizar las actividades de la semana
 
 1. Tomar la actividad pendiente siempre y cuando el integrante del equipo tenga espacio en su agenda de compromisos.
+
+#### Participar y proponer en la reuniones
+
+1. Realizar una lluvia de ideas.
+2. Establecer un orden del día.
+
+#### Informar al equipo en caso de problemas, con tiempo
+
+1. En caso de no cumplir con el calendario de entregas, hablar con el grupo y/o definir una sesión para describir el problema y hallar la solución en equipo.
+
+#### Estar atentos en ayudar los días de entrega
+
+1. Establecer una reunión de seguimiento a mitad de semana para conocer los avances del equipo.
