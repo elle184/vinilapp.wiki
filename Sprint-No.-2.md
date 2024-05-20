@@ -113,4 +113,4 @@ Se hace clic en Coleccionistas para obtener la lista
 #### Más compromiso al momento de las entregas
 
 1. Tener una lista de actividades a realizar.
-2. 
+2. Definir un calendario de entregas de las actividades.
