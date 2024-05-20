@@ -88,7 +88,7 @@ Se hace clic en Coleccionistas para obtener la lista
 
 
 Horas estimadas: 3 horas por persona
-Horas dedicadas: 25.7 horas en total
+Horas dedicadas: 25.7 horas en total por semana
 Motivo de desviación: Ajustes basados en conocimiento adquirido del Sprint 1
 
 En el Sprint 2, se aplicaron los aprendizajes del Sprint 1, lo que resultó en una estimación más precisa de las horas necesarias para completar cada historia de usuario. A pesar de los ajustes, el total de horas dedicadas fue de 25.7 horas, lo cual indica una mejor planificación y distribución del trabajo en comparación con el Sprint 1.
