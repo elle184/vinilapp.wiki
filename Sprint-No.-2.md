@@ -93,5 +93,4 @@ Se hace clic en Coleccionistas para obtener la lista
 
 ## Retrospectiva
 
-
-
+<img width="1501" alt="Screenshot 2024-05-19 at 9 09 34 PM" src="https://github.com/elle184/vinilapp/assets/2080035/67b4ca99-2668-4251-b5f1-eaf724e733a3">
