@@ -85,4 +85,6 @@ https://github.com/elle184/vinilapp/assets/2080035/073beaf4-248b-4a2b-bfed-4f099
 
 ## Semana 8
 
+**Mayo 21**
+
 https://github.com/elle184/vinilapp/assets/2080035/f9f63694-6914-4ef3-b3f7-2e748e746b60
