@@ -11,7 +11,7 @@
 |HU05 - Consultar listado de coleccionistas|
 |HU06 - Consultar la información detallada de un coleccionista|
 |HU07 - Crear un álbum|
-|HU08 - Asociar tracks con un álbum|
+|HU13 - Crear premios|
 
 
 ## Diseño GUI
