@@ -103,6 +103,7 @@ Cada pico representa una interacción con los botones
 ![image](https://github.com/elle184/vinilapp/assets/129342513/bd9e319d-8615-4511-91da-13636e201710)
 
 De las imágenes anteriores podemos observar que la aplicación puede llegar a hacer casi el 50% del consumo de la CPU, mientras la memoria se mantiene casi que constante en toda la ejecución, y no llega a consumir el 50% del total de la memoria.
+Se observa también bastante variación en el rendimiento de la aplicación en cada caso, puesto que en el primero parece que el consumo de memoria es mayor y esto justificaría que se requieren implementar técnicas para manejo de memoria de forma eficiente. El segundo caso pareciera indicar que la aplicación no consume mucha memoria y el uso de cpu es bajo. El tercer caso en cambio indica que el uso de cpu es mayor y que se requiere optimizar. Habría que realizar más perfilamiento para detectar un comportamiento más acertado de la aplicación y aplicar mecanismos de optimización para que la aplicación sea más eficiente en cuanto al uso de recursos del dispositivo.
 
 
 
