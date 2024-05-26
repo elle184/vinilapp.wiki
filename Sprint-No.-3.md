@@ -91,6 +91,13 @@ Desde el celular con versión de Android 11
 ![image](https://github.com/elle184/vinilapp/assets/142239999/25edd875-7ebd-489f-a934-f15cf7856b9f)
 ![image](https://github.com/elle184/vinilapp/assets/142239999/9e30594a-0823-40aa-aa61-4422214195fe)
 
+Perfilamiento desde Emulador 29
+
+![image](https://github.com/elle184/vinilapp/assets/142239999/63a21850-96d2-4322-9eea-8c1df155acde)
+![image](https://github.com/elle184/vinilapp/assets/142239999/adde9931-e782-40dd-99f7-19a4fdbe771e)
+
+
+
 
 
 
