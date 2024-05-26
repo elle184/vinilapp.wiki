@@ -80,6 +80,23 @@ Luego de aplicar algunas correcciones, se obtiene el siguiente resultado, el cua
 
 
 ## Reporte del Perfilamiento de la App
+Desde el celular con versión de Android 11
+![image](https://github.com/elle184/vinilapp/assets/142239999/3fbccfa4-b127-41a4-9548-49e14460d5fa)
+![image](https://github.com/elle184/vinilapp/assets/142239999/e36fb71c-d75b-4ef8-94b1-d101212952ba)
+![image](https://github.com/elle184/vinilapp/assets/142239999/797df480-fad8-4942-bcf5-6ce4a8963075)
+![image](https://github.com/elle184/vinilapp/assets/142239999/8458f8dc-267c-4e2a-bb72-f6a12a4a9e65)
+![image](https://github.com/elle184/vinilapp/assets/142239999/243acd02-fb9b-474d-a915-efd101959239)
+![image](https://github.com/elle184/vinilapp/assets/142239999/18f212c7-6996-40a9-b184-4cb1b17f8683)
+![image](https://github.com/elle184/vinilapp/assets/142239999/71b44228-8032-4bbf-86c7-118da6c7b4b0)
+![image](https://github.com/elle184/vinilapp/assets/142239999/25edd875-7ebd-489f-a934-f15cf7856b9f)
+![image](https://github.com/elle184/vinilapp/assets/142239999/9e30594a-0823-40aa-aa61-4422214195fe)
+
+
+
+
+
+
+
 
 
 
