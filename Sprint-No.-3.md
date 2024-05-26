@@ -14,7 +14,7 @@
 |HU13 - Crear premios|
 
 
-*Nota: se implementa la HU13 en lugar de la HU08, ya que como se tenía una deuda desde la primera semana era posible por velocidad y similitud con la HU07, implementar la HU13.
+*Nota: inicialmente se había seleccionado implementar la HU08 en lugar de la HU13, ya que como se tenía una deuda desde la primera semana era posible por velocidad y similitud con la HU07, implementar la HU13.
 
 ## Diseño GUI
 
@@ -42,6 +42,7 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 ### Diagrama de Componentes
 
 
+![Componentes3](https://github.com/elle184/vinilapp/assets/129342513/b5f98780-0cbe-4b0e-a0c5-5ac303497f0b)
 
 
 
