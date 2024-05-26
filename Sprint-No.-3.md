@@ -101,12 +101,6 @@ Perfilamiento desde Emulador 29
 
 
 
-
-
-
-
-
-
 ## Buenas prácticas
 
 Para evitar los ANRs se incluyó el manejo de error al solicitar información al API, de tal manera que la aplicación no se bloqueara sino que si algo fallaba mostrara un mensaje de error en la pantalla y terminara el proceso.  
