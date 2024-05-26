@@ -59,6 +59,12 @@ Estos archivos se borran puesto que no se usan en la app, quedando las carpetas 
 
 ![image](https://github.com/elle184/vinilapp/assets/129342513/8e709ea6-7bdf-4f0c-af8d-429819caf490)
 
+Al ejecutar la herramienta de Inspección de Código de Android Studio obtenemos el siguiente resultado:
+
+![image](https://github.com/elle184/vinilapp/assets/129342513/97a3285a-c400-4537-88f3-cd2a84004a87)
+
+
+
 
 
 ## Reporte del Perfilamiento de la App
