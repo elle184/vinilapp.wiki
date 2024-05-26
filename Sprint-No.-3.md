@@ -14,6 +14,8 @@
 |HU13 - Crear premios|
 
 
+*Nota: se implementa la HU13 en lugar de la HU08, ya que como se tenía una deuda desde la primera semana era posible por velocidad y similitud con la HU07, implementar la HU13.
+
 ## Diseño GUI
 
 Se realizaron modificaciones en la interfaz para las historias de usuario definidas en el punto anterior. Para ver en detalle estas modificionaes, ver el enlace de 
