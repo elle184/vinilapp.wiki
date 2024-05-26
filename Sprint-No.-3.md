@@ -22,7 +22,7 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 [Figma](https://www.figma.com/file/qcthDM1hSWQ2BSOiGJb0xm/VinilApp?type=design&node-id=0%3A1&mode=design&t=nSPfnhzcOKZRgMNI-1)
 
 ## Estrategia de Pruebas
-[Estrategía de Pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%202/Ingenier%C3%ADa%20de%20software%20para%20aplicaciones%20m%C3%B3viles/Semana%203/[Estrategia_de_pruebas_Sprint2.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%202/Ingenier%C3%ADa%20de%20software%20para%20aplicaciones%20m%C3%B3viles/Semana%203/Estrategia_de_pruebas_Sprint2.docx?d=wfba343f6929c44278d2d4a606745878c&csf=1&web=1&e=9FanH2)?d=wfba343f6929c44278d2d4a606745878c&csf=1&web=1&e=9FanH2)
+[Estrategía de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_becerraa_uniandes_edu_co/EfZDo_uckidEjS1KYGdFh4wBkJfVOWEgTkGMNkzmnKmMQA?e=4ZCefS)
 
 
 
@@ -120,4 +120,4 @@ Para mejorar la accesibilidad se hicieron cambios sencillos pero significativos 
 ## Accesibilidad
 
 Sobre la revisión realizada en la aplicación ver el documento de Estrategia de Pruebas, en donde se incluyó el reporte.
-https://uniandes-my.sharepoint.com/:w:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%202/Ingenier%C3%ADa%20de%20software%20para%20aplicaciones%20m%C3%B3viles/Semana%203/[Estrategia_de_pruebas_Sprint2.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%202/Ingenier%C3%ADa%20de%20software%20para%20aplicaciones%20m%C3%B3viles/Semana%203/Estrategia_de_pruebas_Sprint2.docx?d=wfba343f6929c44278d2d4a606745878c&csf=1&web=1&e=9FanH2)?d=wfba343f6929c44278d2d4a606745878c&csf=1&web=1&e=9FanH2
+[Accesibilidad](https://uniandes-my.sharepoint.com/:w:/g/personal/a_becerraa_uniandes_edu_co/EfZDo_uckidEjS1KYGdFh4wBkJfVOWEgTkGMNkzmnKmMQA?e=4ZCefS)
