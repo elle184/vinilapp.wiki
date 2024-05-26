@@ -80,3 +80,16 @@ Luego de aplicar algunas correcciones, se obtiene el siguiente resultado, el cua
 
 
 ## Reporte del Perfilamiento de la App
+
+
+
+## Buenas prácticas
+
+Para evitar los ANRs se incluyó el manejo de error al solicitar información al API, de tal manera que la aplicación no se bloqueara sino que si algo fallaba mostrara un mensaje de error en la pantalla y terminara el proceso.  
+Para mejorar la accesibilidad se hicieron cambios sencillos pero significativos para el uso de la aplicación. Entre ellos tenemos que para las imágenes se añadió una descripción, se modificó el tamaño de los elementos para que cumplieran con mínimo 48dp, se modificaron algunos colores de letra que eran muy claros y para los campos de ingreso de información se indicó que tipo de información se debía ingresar. 
+
+
+## Accesibilidad
+
+Sobre la revisión realizada en la aplicación ver el documento de Estrategia de Pruebas, en donde se incluyó el reporte.
+
