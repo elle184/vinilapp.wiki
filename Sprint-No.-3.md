@@ -63,6 +63,10 @@ Al ejecutar la herramienta de Inspección de Código de Android Studio obtenemos
 
 ![image](https://github.com/elle184/vinilapp/assets/129342513/97a3285a-c400-4537-88f3-cd2a84004a87)
 
+Para Android se tiene un error de referencia inexistente:
+
+![image](https://github.com/elle184/vinilapp/assets/129342513/31da6ca7-dfcb-404b-81e7-ad60881ec9c3)
+
 
 
 
