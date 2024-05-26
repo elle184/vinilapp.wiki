@@ -96,6 +96,14 @@ Perfilamiento desde Emulador 29
 ![image](https://github.com/elle184/vinilapp/assets/142239999/63a21850-96d2-4322-9eea-8c1df155acde)
 ![image](https://github.com/elle184/vinilapp/assets/142239999/adde9931-e782-40dd-99f7-19a4fdbe771e)
 
+Desde Emulador Pixel 3a API 29
+
+Cada pico representa una interacción con los botones
+![image](https://github.com/elle184/vinilapp/assets/129342513/e9c278f7-7673-418e-aa04-7d6431528712)
+![image](https://github.com/elle184/vinilapp/assets/129342513/bd9e319d-8615-4511-91da-13636e201710)
+
+De las imágenes anteriores podemos observar que la aplicación puede llegar a hacer casi el 50% del consumo de la CPU, mientras la memoria se mantiene casi que constante en toda la ejecución, y no llega a consumir el 50% del total de la memoria.
+
 
 
 
