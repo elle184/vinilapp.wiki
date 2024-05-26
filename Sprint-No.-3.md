@@ -29,7 +29,8 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 
 ### Diagrama de Clases
 
-![class-diagram(1)](https://github.com/elle184/vinilapp/assets/129342513/5d4f1c30-6f26-4de4-9547-c9b3a084c653)
+![class-diagram(2)](https://github.com/elle184/vinilapp/assets/129342513/ac01616b-f587-4b15-a223-52a3730b1b20)
+
 
 
 ### Diagrama de Paquetes
