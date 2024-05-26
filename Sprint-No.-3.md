@@ -67,6 +67,14 @@ Para Android se tiene un error de referencia inexistente:
 
 ![image](https://github.com/elle184/vinilapp/assets/129342513/31da6ca7-dfcb-404b-81e7-ad60881ec9c3)
 
+Se corrigen algunos errores de texto basura como el siguiente: 
+
+![image](https://github.com/elle184/vinilapp/assets/129342513/ce2e6866-c9f2-4d1c-b89c-4da5666d4c46)
+
+Luego de aplicar algunas correcciones, se obtiene el siguiente resultado, el cual indica que aún permanecen algunas falencias. Por el momento se opta por dejarlas allí ya que algunas conciernen a las versiones de las librerías, tema del que no se tiene el conocimiento completo para solucionarlo. Sobre las correcciones de internacionalización, a pesar de que se habló en el curso sobre el tema, no hace parte de los requisitos solicitados para el Sprint 3.
+
+![image](https://github.com/elle184/vinilapp/assets/129342513/bcf4eae5-91a8-4921-836c-534525f92466)
+
 
 
 
