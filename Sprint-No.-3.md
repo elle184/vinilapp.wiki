@@ -50,6 +50,11 @@ Se realizaron modificaciones en la interfaz para las historias de usuario defini
 
 ## Microoptimizaciones
 
+Se identifica que en la rama develop se encuentran algunos archivos anteriores en el layout que posiblmente se hayan agregado de las otras ramas. 
+![image](https://github.com/elle184/vinilapp/assets/129342513/28ec4de8-cca6-4c0e-81d5-97476fe3d76c)
+
+Estas se borran puesto que no se usan en la app.
+
 
 
 
